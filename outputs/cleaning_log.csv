@@ -1,0 +1,12 @@
+Step,Rule,Values changed,Rows after,Note
+1,"Load file as cp1252, confirm 21 columns",0,9994,"0 ragged lines; 0 missing values in 209,874 cells"
+2a,Replace non-breaking spaces with normal spaces,225,9994,427 characters in 225 Product Name values
+2b,Trim leading and trailing spaces,16,9994,Product Name: 16
+2c,Log remaining non-ASCII characters (no change),0,9994,8 character/column pairs in 142 rows; saved to outputs/non_ascii_characters.csv
+3,Set types; pad 4-digit postal codes to 5,438,9994,"438 postal codes padded; 19,988 dates parsed; 4,001 Sales values keep 3-4 decimals"
+4,Remove exact duplicates and duplicate Row IDs,0,9994,Row IDs 3406 and 3407 match on all other columns; both kept (not exact duplicates)
+5,Add Shipping Days,9994,9994,range 0 to 7 days
+6,Add Profit Margin % (asserted Sales > 0 on every row),9994,9994,smallest Sales value is 0.444
+7,"Add Year, Quarter, Month, Year-Month",39976,9994,48 months
+8,Add Is Loss and Is Break-even flags (all rows kept),19988,9994,"1,871 loss lines, 65 break-even lines"
+9,Save cleaned CSV (21 original + 8 new columns),0,9994,"data/processed/superstore_cleaned.csv; 2,716,129 bytes"

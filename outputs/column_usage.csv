@@ -1,0 +1,22 @@
+Column,Notebook,Dashboard
+Row ID,Row key; duplicate check (Step 4),Shown in the scatter tooltip for each line
+Order ID,"Order counts (5,009); per-order shipping days",Orders KPI; order counts in every table; scatter tooltip
+Order Date,"Year, Quarter, Month, Year-Month; 48-month trend; seasonality",Year filter; trend drill-down; month-by-year heatmap
+Ship Date,Shipping Days,Average shipping days in the ship mode table
+Ship Mode,Ship mode table (all 4),Ship mode table on Overview
+Customer ID,Customer count (793); customer table,Customers KPI; searchable customer table
+Customer Name,Customer table,Searchable customer table
+Segment,Segment table and chart,Segment filter; sales by segment chart
+Country,"Audited: ""United States"" on all 9,994 rows",Documented in the footer and data notes only (constant)
+City,"City table (604 places, 531 names)",Searchable city table
+State,All 49 states ranked,Ranked state bars; city table
+Postal Code,Padded to 5 digits; listed per city,Postal codes column in the city table
+Region,Region comparison; region by category,Region filter; region comparison; region by category grid
+Product ID,"Product table (1,862); top 10",Searchable product table; top 10 tooltip
+Product Name,Text fixes; product table; top 10,Top 10 chart; product table; scatter tooltip
+Category,Category table; colours,Category filter; category chart; colour of top 10 and scatter
+Sub-Category,Profit for all 17,Sub-category profit chart; product table
+Sales,"Every total, chart and table","Every KPI, chart and table"
+Quantity,Units in every summary table,Units in KPIs and tables
+Discount,Scatter; 12-level table,Discount scatter; discount table; product table
+Profit,"Every total, margin and loss flag","Every KPI, chart and table"
