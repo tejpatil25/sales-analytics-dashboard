@@ -3,6 +3,7 @@
 An end-to-end analytics project on the Kaggle "Sample - Superstore" dataset: a cleaning and analysis notebook in pandas, 13 static charts in Matplotlib and Seaborn, and an interactive business intelligence report that is a single HTML file and works offline.
 
 **Author:** Tejal Patil, B.Tech Artificial Intelligence and Data Science
+
 **Data:** 9,994 order lines, 5,009 orders, 793 customers, 21 columns, orders placed from 3 January 2014 to 30 December 2017
 
 | Headline (no filters) | Value |
